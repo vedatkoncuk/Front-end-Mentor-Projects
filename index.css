@@ -1,0 +1,41 @@
+*
+{
+  font-family: Roboto,arial;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+p
+{
+  font-size: 14px;
+  padding: 0px 1.6rem;
+  line-height: 20px;
+  color: #68778d;
+}
+body
+{
+  background-color: #d6e2f0;
+}
+.backroundContainer
+{
+  background-color: #fff;
+  width: 300px;
+  height: 470px;
+  margin-top: 7rem;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+  border-radius: 25px;
+}
+.imgClass
+{
+ width: 100%;
+ padding: 1rem;
+ text-align: center;
+ border-radius: 25px;
+ margin-bottom: 0px;
+}
+h2
+{
+  margin-bottom: 14px;
+}
